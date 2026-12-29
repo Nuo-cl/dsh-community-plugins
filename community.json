@@ -299,7 +299,7 @@
     "descriptionEn": "RHINE OS is an unofficial, non-commercial Arknights fan theme inspired by Rhine Lab. Its 3D infinity emblem moves from the home screen into dossier-style chats. It supports light and dark modes and reduced motion. Enable one global theme at a time to avoid conflicting styles. By default, the intro takes over the DSH loading screen and may overlap with other startup animations. Press Esc to skip it or turn it off in Settings → Theme Skins.",
     "repo": "https://github.com/Nuo-cl/dsh-arknights-skins",
     "npm": "dsh-arknights-skins",
-    "version": "0.3.4",
+    "version": "0.4.0",
     "category": "ui",
     "subcategory": "render"
   },
